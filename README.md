@@ -1,6 +1,6 @@
 # docflow
 
-[![docflow — tema vira documentário](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docflow/guia/)
+[![docflow — tema vira documentário](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docflow/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
