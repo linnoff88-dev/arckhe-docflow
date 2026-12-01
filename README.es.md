@@ -1,6 +1,6 @@
 # docflow
 
-[![docflow — el tema se vuelve documental](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![docflow — el tema se vuelve documental](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docflow/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ docflow es una herramienta de línea de comandos que crea documentales cortos na
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-docflow/
 
 ## De dónde viene
 
@@ -67,7 +67,7 @@ En el video, el autor pegaba 2 bloques de prompts y hacía clic en varios botone
 acepta un bloque completo y genera todo numerado, así que el robot (`motores/flow.mjs`, Playwright)
 solo repite los clics:
 
-1. abre `labs.google/flow` en un Chromium con perfil propio, ya con sesión iniciada (`~/.config/docflow/chrome-flow`), en la pantalla virtual `:99`;
+1. abre `labs.google/flow` en un Chromium con perfil propio, ya con sesión iniciada (`~/.config/arckhe-docflow/chrome-flow`), en la pantalla virtual `:99`;
 2. nuevo proyecto → formato 16:9 → activa el agente;
 3. pega el `bloco-imagens.txt` (prompts numerados `001…N`) y lo envía;
 4. hace clic en "aprobar siempre"/"aprobar" cada vez que el agente lo pide;
@@ -173,7 +173,7 @@ musica: ~/projetos/ARCKHÉvox/jobs/audio_library/music/<faixa>.mp3
 canal: lives10         # canal de yt-pubx
 ```
 
-### Lo que sale en `~/projetos/output/docflow/<slug>/`
+### Lo que sale en `~/projetos/output/arckhe-docflow/<slug>/`
 
 | Archivo | Qué es |
 |---|---|
@@ -195,7 +195,7 @@ canal: lives10         # canal de yt-pubx
 ## Video modelo
 
 **"El Antiguo Egipto en un minuto: del Nilo a Cleopatra"**: 6 escenas, 55 s, 16:9, motor Agnes,
-voz `nei`. Está en `~/projetos/output/docflow/egito-antigo/final.mp4`.
+voz `nei`. Está en `~/projetos/output/arckhe-docflow/egito-antigo/final.mp4`.
 
 Lo que se midió en esta primera ronda:
 

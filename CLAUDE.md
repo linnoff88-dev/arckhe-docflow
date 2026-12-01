@@ -2,7 +2,7 @@
 
 Tema → documentário curto narrado → YouTube. Plano, tabela dos 3 caminhos e estado dos motores: README.md.
 
-- Saída sempre em `~/projetos/output/docflow/<slug>/`; o repo só tem código e temas.
+- Saída sempre em `~/projetos/output/arckhe-docflow/<slug>/`; o repo só tem código e temas.
 - Motor `flow` = Google Flow pelo navegador (conta linnoff88-dev). Login é do Nei (VNC :5900), nunca do agente.
 - API Agnes autorizada (07/10/2026). Kie/Gemini/outras APIs: só com autorizaçêo explícita.
 - Publicar no YouTube só com `publicar --enviar` depois de o Nei aprovar vídeo e thumb.

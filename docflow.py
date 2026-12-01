@@ -13,7 +13,7 @@ CapCut -> YouTube) sem passos manuais:
   publicar  yt-pubx (dry-run por padrêo; --enviar sobe de verdade)
   tudo      roteiro -> gerar -> narrar -> montar (para antes de publicar)
 
-Saída: ~/projetos/output/docflow/<slug>/
+Saída: ~/projetos/output/arckhe-docflow/<slug>/
 """
 import argparse, json, os, re, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
@@ -53,11 +53,11 @@ ESTILOS = {
         'resumo': 'Explicativo no estilo dos canais de divulgaçêo: gancho de cena com paradoxo, '
                   'promessa, analogia, prova na tela (print grifado), grafismos animados, mapas ao vivo '
                   'e b-roll de cARCKHÉ (Agnes); corte a cada 4–5 s.',
-        'exemplo': '~/projetos/output/docflow/elnino-historia/final-sem-apresentador.mp4 (piloto)',
+        'exemplo': '~/projetos/output/arckhe-docflow/elnino-historia/final-sem-apresentador.mp4 (piloto)',
         'tema': {'motor': 'historia', 'ritmo': 'dinamico', 'formato': '16:9', 'duracao_cena': 30}},
     'historia-apresentador': {
         'resumo': 'O estilo historia com o avatar do Nei (HeyGen, pago) abrindo e fechando blocos.',
-        'exemplo': '~/projetos/output/docflow/elnino-historia/final-com-apresentador.mp4 (piloto)',
+        'exemplo': '~/projetos/output/arckhe-docflow/elnino-historia/final-com-apresentador.mp4 (piloto)',
         'tema': {'motor': 'historia', 'ritmo': 'dinamico', 'formato': '16:9', 'duracao_cena': 30,
                  'apresentador': True}},
 }
@@ -312,7 +312,7 @@ def descricao(p, t):
               *([f'📌 Fontes: {t["fontes"].strip()}', ''] if t.get('fontes') else []),
               '🛠️ Como este vídeo foi feito',
               'Produzido de ponta a ponta pelo docflow, projeto aberto do ARCKHÉ que transforma '
-              'um tema em documentário curto narrado: https://github.com/linnoff88-dev/docflow',
+              'um tema em documentário curto narrado: https://github.com/linnoff88-dev/arckhe-docflow',
               '• Roteiro, texto da narraçêo e prompts: Codex (OpenAI), pela assinatura',
               *('• ' + x for x in MOTORES.get(t.get('motor', 'agnes'), [])),
               *(['• Fotos refeitas por IA a partir das originais: Agnes AI (agnes-image-2.1-flash, '

@@ -1,6 +1,6 @@
 # docflow
 
-[![docflow — topic becomes documentary](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![docflow — topic becomes documentary](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docflow/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ docflow is a command-line tool that creates short narrated documentaries, the ki
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-docflow/
 
 ## Where it came from
 
@@ -67,7 +67,7 @@ In the video, the author pasted 2 blocks of prompts and clicked many buttons. Th
 accepts a whole block and generates everything numbered, so the robot (`motores/flow.mjs`, Playwright)
 just repeats the clicks:
 
-1. opens `labs.google/flow` in a Chromium with its own profile, already logged in (`~/.config/docflow/chrome-flow`), on the virtual display `:99`;
+1. opens `labs.google/flow` in a Chromium with its own profile, already logged in (`~/.config/arckhe-docflow/chrome-flow`), on the virtual display `:99`;
 2. new project → 16:9 format → turns on the agent;
 3. pastes `bloco-imagens.txt` (numbered prompts `001…N`) and sends it;
 4. clicks "always approve"/"approve" whenever the agent asks;
@@ -172,7 +172,7 @@ musica: ~/projetos/ARCKHÉvox/jobs/audio_library/music/<faixa>.mp3
 canal: lives10         # yt-pubx channel
 ```
 
-### What comes out in `~/projetos/output/docflow/<slug>/`
+### What comes out in `~/projetos/output/arckhe-docflow/<slug>/`
 
 | File | What it is |
 |---|---|
@@ -194,7 +194,7 @@ canal: lives10         # yt-pubx channel
 ## Sample video
 
 **"Ancient Egypt in one minute: from the Nile to Cleopatra"**: 6 scenes, 55 s, 16:9, Agnes engine,
-voice `nei`. It is at `~/projetos/output/docflow/egito-antigo/final.mp4`.
+voice `nei`. It is at `~/projetos/output/arckhe-docflow/egito-antigo/final.mp4`.
 
 What was measured in this first round:
 

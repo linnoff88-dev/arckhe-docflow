@@ -1,6 +1,6 @@
 # Cânions dos Aparados da Serra (RS/SC): promocional de destino com fotos reais (Wikimedia Commons,
 # licença livre), mapas animados e pousadas com cavalgada ou caminhada. Pesquisa de 09/10/2026:
-# ~/projetos/output/docflow/canions-serra/{fatos.md,pousadas.md}. Pousada só entra com a oferta
+# ~/projetos/output/arckhe-docflow/canions-serra/{fatos.md,pousadas.md}. Pousada só entra com a oferta
 # confirmada no site oficial dela; preço nêo entra (muda).
 slug: canions-serra
 estilo: turismo
@@ -10,11 +10,11 @@ duracao_cena: 11
 formato: "16:9"
 idioma: "português do Brasil"
 referencias: "nenhuma"
-imagens_reais: ~/projetos/output/docflow/canions-serra/fontes
+imagens_reais: ~/projetos/output/arckhe-docflow/canions-serra/fontes
 voz: nei
 musica: ~/projetos/ARCKHÉvox/jobs/audio_library/music/freesound_716385_Epic_Heroic_Soundtrack_-_Above_The_Sky.mp3
 canal: lives10
-cta_imagem: ~/projetos/output/docflow/canions-serra/fontes/23-morro-da-igreja-mar-de-nuvens.jpg
+cta_imagem: ~/projetos/output/arckhe-docflow/canions-serra/fontes/23-morro-da-igreja-mar-de-nuvens.jpg
 cta_fala: "Este vídeo foi feito com inteligência artificial pelo ARCKHÉ ponto club. Quer aprender a fazer igual? Acesse ARCKHÉ ponto club. É gratuito."
 
 fatos: |
@@ -72,7 +72,7 @@ graficos:
     subtitulo: "Divisa do Rio Grande do Sul com Santa Catarina"
     fonte: "Infomase/NordNordWest (Wikimedia Commons, CC BY-SA)"
     credito_mapa: "Mapa: Infomase/NordNordWest · CC BY-SA (Wikimedia Commons)"
-    base: ~/projetos/output/docflow/canions-serra/fontes/mapa-01-relevo-brasil.jpg
+    base: ~/projetos/output/arckhe-docflow/canions-serra/fontes/mapa-01-relevo-brasil.jpg
     bounds: [-74.5, -34.0, -32.0, 6.0]
     vista: [-52.5, -17.0, 34]
     vista_fim: [-50.4, -29.0, 4.6]
@@ -88,7 +88,7 @@ graficos:
     subtitulo: "Cerca de 250 km de escarpas (Serviço Geológico do Brasil)"
     fonte: "Infomase/NordNordWest (Wikimedia Commons, CC BY-SA)"
     credito_mapa: "Mapa: Infomase/NordNordWest · CC BY-SA · posições aproximadas"
-    base: ~/projetos/output/docflow/canions-serra/fontes/mapa-01-relevo-brasil.jpg
+    base: ~/projetos/output/arckhe-docflow/canions-serra/fontes/mapa-01-relevo-brasil.jpg
     bounds: [-74.5, -34.0, -32.0, 6.0]
     vista: [-49.7, -28.45, 4.2]
     vista_fim: [-49.8, -28.45, 3.3]
@@ -103,7 +103,7 @@ graficos:
     subtitulo: "Segundo o site de cada uma (conferido em 09/10/2026)"
     fonte: "Infomase/NordNordWest (Wikimedia Commons, CC BY-SA)"
     credito_mapa: "Mapa: Infomase/NordNordWest · CC BY-SA · cidades"
-    base: ~/projetos/output/docflow/canions-serra/fontes/mapa-01-relevo-brasil.jpg
+    base: ~/projetos/output/arckhe-docflow/canions-serra/fontes/mapa-01-relevo-brasil.jpg
     bounds: [-74.5, -34.0, -32.0, 6.0]
     vista: [-49.95, -28.65, 3.3]
     pontos:
@@ -115,7 +115,7 @@ graficos:
     tipo: lista
     titulo: "A cavalo"
     fonte: "sites oficiais das pousadas (09/10/2026)"
-    fundo: ~/projetos/output/docflow/canions-serra/fontes/18-cavalgada-campos-de-cima-da-serra.jpg
+    fundo: ~/projetos/output/arckhe-docflow/canions-serra/fontes/18-cavalgada-campos-de-cima-da-serra.jpg
     rodape: "Segundo o site de cada pousada · links na descriçêo"
     linhas:
       - {t: "Parador Cambará do Sul", s: "Cambará do Sul · RS"}
@@ -128,7 +128,7 @@ graficos:
     tipo: lista
     titulo: "Trilhas e caminhadas"
     fonte: "sites oficiais das pousadas (09/10/2026)"
-    fundo: ~/projetos/output/docflow/canions-serra/fontes/05-itaimbezinho-araucarias-trilha-borda.jpg
+    fundo: ~/projetos/output/arckhe-docflow/canions-serra/fontes/05-itaimbezinho-araucarias-trilha-borda.jpg
     rodape: "Segundo o site de cada pousada · links na descriçêo"
     linhas:
       - {t: "Recanto dos Canyons", s: "Praia Grande · SC"}
@@ -139,7 +139,7 @@ graficos:
     tipo: lista
     titulo: "Para pesquisar"
     fonte: "endereços oficiais conferidos em 09/10/2026"
-    fundo: ~/projetos/output/docflow/canions-serra/fontes/11-fortaleza-horizonte.jpg
+    fundo: ~/projetos/output/arckhe-docflow/canions-serra/fontes/11-fortaleza-horizonte.jpg
     rodape: "Links completos na descriçêo do vídeo"
     linhas:
       - {t: "canionsverdes.com.br", s: "parques, trilhas e ingressos"}
