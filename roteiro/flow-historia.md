@@ -38,7 +38,7 @@ respostas abaixo e devolve TUDO de uma vez, sem perguntar nada.
 ## Visuais (um a cada 4–5 s de fala; cada bloco tem de 3 a 9)
 Tipos permitidos e campos:
 - {{"tipo":"mapa","vista":"pacifico|globo|brasil-temp|sul-vento|brasil-chuva|atlantico-mar|mundo-vento"}} (mapa ao vivo de hoje)
-- {{"tipo":"broll","id":"<id da lista broll>"}} (cena de cARCKHÉ gerada por IA; sem texto, sem pessoas famosas)
+- {{"tipo":"broll","id":"<id da lista broll>"}} (cena de cinema gerada por IA; sem texto, sem pessoas famosas)
 - {{"tipo":"prova","url":"<URL dos Fatos>","trecho":"<frase EXATA, copiada da página, no idioma dela>","selo":"site · data"}}
 - {{"tipo":"termometro","valor":3.2,"rotulo":"...","fonte_txt":"..."}}
 - {{"tipo":"contador","valor":12562,"casas":0,"prefixo":"","sufixo":"","rotulo":"...","antes":"comparaçêo curta","fonte_txt":"..."}}
@@ -56,7 +56,7 @@ Responda APENAS com um JSON válido, sem markdown, neste formato:
 {{
   "titulo": "...",
   "gancho": {{"frase": "2 a 6 palavras em MAIÚSCULAS (vira o frame 0 e a thumb)", "destaques": "qual palavra em qual cor", "cena": "imagem de impacto, um foco só, sem outro texto"}},
-  "broll": {{"id-curto": "prompt em inglês, cARCKHÉtográfico, sem texto", "...": "..."}},
+  "broll": {{"id-curto": "prompt em inglês, cinematográfico, sem texto", "...": "..."}},
   "cenas": [
     {{"n": 1, "apresentador": false, "narracao": "...", "visuais": [{{"tipo": "mapa", "vista": "pacifico"}}]}}
   ],

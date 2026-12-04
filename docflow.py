@@ -52,7 +52,7 @@ ESTILOS = {
     'historia': {
         'resumo': 'Explicativo no estilo dos canais de divulgaçêo: gancho de cena com paradoxo, '
                   'promessa, analogia, prova na tela (print grifado), grafismos animados, mapas ao vivo '
-                  'e b-roll de cARCKHÉ (Agnes); corte a cada 4–5 s.',
+                  'e b-roll de cinema (Agnes); corte a cada 4–5 s.',
         'exemplo': '~/projetos/output/arckhe-docflow/elnino-historia/final-sem-apresentador.mp4 (piloto)',
         'tema': {'motor': 'historia', 'ritmo': 'dinamico', 'formato': '16:9', 'duracao_cena': 30}},
     'historia-apresentador': {
@@ -288,7 +288,7 @@ MOTORES = {
     'flow': ['Imagens e vídeos: Google Flow (agente), automatizado no navegador'],
     'reais': ['Imagens: mapas, satélite e fotos reais (créditos abaixo), sem IA',
               'Gráficos: matplotlib, com os dados das fontes citadas'],
-    'historia': ['Cenas de cARCKHÉ: Agnes AI (imagem e imagem → vídeo), por API',
+    'historia': ['Cenas de cinema: Agnes AI (imagem e imagem → vídeo), por API',
                  'Mapas animados ao vivo: earth.nullschool.net (Cameron Beccario), dados NOAA',
                  'Prints de páginas oficiais com o trecho grifado (fonte e data na tela)',
                  'Grafismos animados: Python/PIL, com os dados das fontes citadas'],

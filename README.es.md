@@ -1,6 +1,6 @@
 # docflow
 
-[![docflow — el tema se vuelve documental](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docflow/
+[![docflow — el tema se vuelve documental](https://linnoff88-dev.github.io/arckhe-docflow/guia/)](https://linnoff88-dev.github.io/arckhe-docflow/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -161,7 +161,7 @@ línea o barras).
 ```yaml
 slug: egito-antigo
 tema: "El Antiguo Egipto en un minuto ..."
-estilo: "realistic cARCKHÉtic documentary, natural golden light, 35mm film look"
+estilo: "realistic cinematic documentary, natural golden light, 35mm film look"
 duracao_total: 60      # 3. duración total (s)
 duracao_cena: 10       # 4. duración de cada escena (s) → 6 escenas
 formato: "16:9"        # 5. formato

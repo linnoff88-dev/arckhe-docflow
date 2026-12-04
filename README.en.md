@@ -1,6 +1,6 @@
 # docflow
 
-[![docflow — topic becomes documentary](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docflow/
+[![docflow — topic becomes documentary](https://linnoff88-dev.github.io/arckhe-docflow/guia/)](https://linnoff88-dev.github.io/arckhe-docflow/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -132,7 +132,7 @@ To redo an AI clip, delete `videos/NNN.mp4` and run `gerar`: only that one is re
 | `documentario` | AI-generated scenes (image → video), calm narration | [Egypt](https://www.youtube.com/watch?v=TsVY4UUc5gI) |
 | `reais` | real maps, satellite and photos, animated charts, numbers on screen | [El Niño in numbers](https://www.youtube.com/watch?v=IE_D18omUjE) |
 | `alerta-vertical` | 9:16 Short: ALERT on top, image above, live map below, word-by-word captions (hand-built prototype) | [El Niño ALERT](https://www.youtube.com/watch?v=6OzZWiQHHdw) |
-| `historia` | explainer in the style of science-communication channels: viral opening (frame 0 = impact art with the hook line, also used as the thumbnail, and 1.5–2.4 s cuts in the first ~20 s), promise, analogy, **on-screen proof** (official page screenshot with the passage highlighted), animated graphics, earth.nullschool live maps and Agnes cARCKHÉtic b-roll; a cut every 4–5 s | El Niño pilot (3 min) |
+| `historia` | explainer in the style of science-communication channels: viral opening (frame 0 = impact art with the hook line, also used as the thumbnail, and 1.5–2.4 s cuts in the first ~20 s), promise, analogy, **on-screen proof** (official page screenshot with the passage highlighted), animated graphics, earth.nullschool live maps and Agnes cinematic b-roll; a cut every 4–5 s | El Niño pilot (3 min) |
 | `historia-apresentador` | the same, with Nei's avatar (HeyGen, paid) in some blocks | El Niño pilot |
 
 In the `historia` style the script template (`roteiro/flow-historia.md`) returns, per block, the narration and the list of visuals. `gerar` makes the b-roll and narration; `montar` records the live maps, takes the screenshots and draws the graphics. Avatar: `./docflow apresentador themes/x.yaml --look computador --teste` renders only the first block and prints the real cost.
@@ -160,7 +160,7 @@ numbers the narration may use) and `graficos:` (series that become animated line
 ```yaml
 slug: egito-antigo
 tema: "Ancient Egypt in one minute ..."
-estilo: "realistic cARCKHÉtic documentary, natural golden light, 35mm film look"
+estilo: "realistic cinematic documentary, natural golden light, 35mm film look"
 duracao_total: 60      # 3. total duration (s)
 duracao_cena: 10       # 4. duration of each scene (s) → 6 scenes
 formato: "16:9"        # 5. format
